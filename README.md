@@ -19,6 +19,11 @@
 
 ## 📫 Connect with Me
 
+- GitHub: https://github.com/kunwaradityasingh-boy
+- LinkedIn: https://www.linkedin.com/in/kunwar-aditya-singh-6b73762b5/
+
+## 🛠️ Tech Stack
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -26,11 +31,6 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
-- GitHub: https://github.com/kunwaradityasingh-boy
-- LinkedIn: https://www.linkedin.com/in/kunwar-aditya-singh-6b73762b5/
-
-## 🛠️ Tech Stack
 
 C++ 
 • Python 
