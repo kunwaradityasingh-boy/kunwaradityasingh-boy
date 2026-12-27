@@ -31,6 +31,14 @@
 
 ---
 
+### 🎯 Currently Building & Learning
+
+- 🤖 Expanding **[J.A.R.V.I.S. v3.1](https://github.com/kunwaradityasingh-boy/J.A.R.V.I.S)** — local-first multilingual voice assistant, RAG memory, and guarded automation.
+- ☁️ Deepening **Cloud & DevOps** workflows with **Docker**, **Kubernetes**, **AWS**, and automated **GitHub Actions CI/CD**.
+- 🧪 Hardening production AI backends with **FastAPI**, automated test suites, and security-first engineering.
+
+---
+
 ### 🚀 Featured Projects
 
 | Project | Stack | Highlights |
@@ -100,6 +108,10 @@
 ---
 
 ### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="./assets/stats-card.svg" alt="GitHub Stats &amp; Top Languages" width="820" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kunwaradityasingh-boy&theme=tokyonight&hide_border=true&background=080B12&ring=35D6F2&fire=8275FF&currStreakLabel=35D6F2" alt="GitHub Streak" />
