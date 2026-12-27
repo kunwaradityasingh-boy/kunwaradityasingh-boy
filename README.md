@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,50:101725,100:35D6F2&height=190&section=header&text=Kunwar%20Aditya%20Singh&fontSize=42&fontColor=F4F7FC&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Cloud%20%26%20DevOps%20Engineer%20Intern&descAlignY=62&descSize=16" alt="Header Banner" />
+  <img src="./assets/header-banner.svg" alt="Kunwar Aditya Singh — AI &amp; Data Science | Cloud &amp; DevOps Engineer Intern" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=35D6F2&center=true&vCenter=true&width=680&height=42&lines=Building+J.A.R.V.I.S.+v3.1+%E2%80%94+Local-First+AI+OS;AWS+%7C+Docker+%7C+Kubernetes+%7C+GitHub+Actions;Python+%7C+FastAPI+%7C+React+%7C+Ollama+%7C+RAG;Open+to+AI%2FML+%26+Cloud%2FDevOps+Internships" alt="Typing SVG" />
+  <img src="./assets/typing-banner.svg" alt="Building J.A.R.V.I.S. v3.1, AWS/Docker/Kubernetes, Python/FastAPI/React/Ollama/RAG" width="680" />
 </p>
 
 <p align="center">
@@ -102,11 +102,6 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kunwaradityasingh-boy&show_icons=true&hide_border=true&bg_color=080B12&title_color=35D6F2&icon_color=8275FF&text_color=F4F7FC" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunwaradityasingh-boy&layout=compact&hide_border=true&bg_color=080B12&title_color=35D6F2&text_color=F4F7FC" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=kunwaradityasingh-boy&theme=tokyonight&hide_border=true&background=080B12&ring=35D6F2&fire=8275FF&currStreakLabel=35D6F2" alt="GitHub Streak" />
 </p>
 
@@ -115,5 +110,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:35D6F2,50:101725,100:080B12&height=100&section=footer" alt="Footer Banner" />
+  <img src="./assets/footer-banner.svg" alt="Footer Banner" width="100%" />
 </p>

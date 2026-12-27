@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="46" viewBox="0 0 800 46">
+  <style>
+    .line {
+      font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace;
+      font-size: 19px;
+      font-weight: 600;
+      fill: #35D6F2;
+      opacity: 0;
+      animation: cycle 12s infinite;
+    }
+    .l1 { animation-delay: 0s; }
+    .l2 { animation-delay: 3s; }
+    .l3 { animation-delay: 6s; }
+    .l4 { animation-delay: 9s; }
+    @keyframes cycle {
+      0%   { opacity: 0; transform: translateY(6px); }
+      4%   { opacity: 1; transform: translateY(0); }
+      21%  { opacity: 1; transform: translateY(0); }
+      25%  { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 0; }
+    }
+  </style>
+  <rect x="60" y="4" width="680" height="38" rx="19" fill="#0D1320" stroke="#35D6F2" stroke-opacity="0.28" stroke-width="1"/>
+  <text x="400" y="29" text-anchor="middle" class="line l1">Building J.A.R.V.I.S. v3.1 — Local-First AI OS</text>
+  <text x="400" y="29" text-anchor="middle" class="line l2">AWS  |  Docker  |  Kubernetes  |  GitHub Actions</text>
+  <text x="400" y="29" text-anchor="middle" class="line l3">Python  |  FastAPI  |  React  |  Ollama  |  RAG</text>
+  <text x="400" y="29" text-anchor="middle" class="line l4">Open to AI/ML &amp; Cloud/DevOps Internships</text>
+</svg>

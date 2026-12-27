@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="52%" stop-color="#101725"/>
+      <stop offset="100%" stop-color="#16324A"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#35D6F2" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#8275FF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#35D6F2" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8275FF" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#35D6F2" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8275FF" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#35D6F2"/>
+      <stop offset="100%" stop-color="#8275FF"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="220" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+
+    <!-- Subtle tech grid -->
+    <g stroke="#35D6F2" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="44" x2="1200" y2="44"/>
+      <line x1="0" y1="88" x2="1200" y2="88"/>
+      <line x1="0" y1="132" x2="1200" y2="132"/>
+      <line x1="0" y1="176" x2="1200" y2="176"/>
+      <line x1="150" y1="0" x2="150" y2="220"/>
+      <line x1="300" y1="0" x2="300" y2="220"/>
+      <line x1="450" y1="0" x2="450" y2="220"/>
+      <line x1="600" y1="0" x2="600" y2="220"/>
+      <line x1="750" y1="0" x2="750" y2="220"/>
+      <line x1="900" y1="0" x2="900" y2="220"/>
+      <line x1="1050" y1="0" x2="1050" y2="220"/>
+    </g>
+
+    <!-- Soft ambient glows -->
+    <circle cx="190" cy="40" r="150" fill="#35D6F2" fill-opacity="0.08"/>
+    <circle cx="1010" cy="170" r="170" fill="#8275FF" fill-opacity="0.10"/>
+
+    <!-- Layered waves -->
+    <path d="M0,160 C220,210 420,120 680,165 C920,205 1060,135 1200,165 L1200,220 L0,220 Z" fill="url(#waveGrad1)"/>
+    <path d="M0,178 C240,135 460,218 720,175 C950,138 1090,198 1200,172 L1200,220 L0,220 Z" fill="url(#waveGrad2)"/>
+
+    <!-- Title & Subtitle -->
+    <text x="600" y="96" text-anchor="middle" fill="#F4F7FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="0.5">
+      Kunwar Aditya Singh
+    </text>
+    <rect x="470" y="114" width="260" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="600" y="146" text-anchor="middle" fill="#B8D9EA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="0.4">
+      AI &amp; Data Science  |  Cloud &amp; DevOps Engineer Intern
+    </text>
+  </g>
+</svg>

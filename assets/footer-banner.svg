@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16324A"/>
+      <stop offset="50%" stop-color="#101725"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </linearGradient>
+    <linearGradient id="fw" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#35D6F2" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#8275FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#35D6F2" stop-opacity="0.24"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect width="1200" height="90" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="1200" height="90" fill="url(#fbg)"/>
+    <path d="M0,34 C260,72 520,8 820,44 C1010,66 1110,28 1200,38 L1200,0 L0,0 Z" fill="url(#fw)"/>
+    <text x="600" y="64" text-anchor="middle" fill="#8FB4C9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="0.6">
+      Let's build intelligent, reliable &amp; scalable systems together.
+    </text>
+  </g>
+</svg>
